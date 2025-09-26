@@ -1,0 +1,10 @@
+name: fire_risk_dashboard
+title:
+username: kaseyzapatka
+account: kaseyzapatka
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15559505
+bundleId: 10951051
+url: https://kaseyzapatka.shinyapps.io/fire_risk_dashboard/
+version: 1
